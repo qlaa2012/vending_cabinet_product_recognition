@@ -1,0 +1,64 @@
+{
+    "model":  "roi_detection/artifacts/weights/current_fused_rgb.pt",
+    "model_sha256":  "af3fe12c06f0aef06aa7371d788450e0a0b3bc9d5955aa9945bb17665d3e179f",
+    "dataset":  "roi_dataset/datasets/",
+    "dataset_images":  469,
+    "scored_images":  466,
+    "headline_classes":  [
+                             "Cylinder",
+                             "Cuboid",
+                             "Pouch",
+                             "Flat_Pack",
+                             "Phone"
+                         ],
+    "map50":  0.5941767626400571,
+    "map50_95":  0.423453986623314,
+    "per_class":  [
+                      {
+                          "class_id":  0,
+                          "class_name":  "Cylinder",
+                          "ground_truth":  280,
+                          "precision":  0.8041217846599216,
+                          "recall":  0.675,
+                          "map50":  0.7444081613637927,
+                          "map50_95":  0.540446225826444
+                      },
+                      {
+                          "class_id":  1,
+                          "class_name":  "Cuboid",
+                          "ground_truth":  87,
+                          "precision":  0.645183308076864,
+                          "recall":  0.5632183908045977,
+                          "map50":  0.5937964502809395,
+                          "map50_95":  0.4466282744433493
+                      },
+                      {
+                          "class_id":  2,
+                          "class_name":  "Pouch",
+                          "ground_truth":  161,
+                          "precision":  0.7079465326242652,
+                          "recall":  0.4472049689440994,
+                          "map50":  0.5448913537541975,
+                          "map50_95":  0.33971931772864117
+                      },
+                      {
+                          "class_id":  3,
+                          "class_name":  "Flat_Pack",
+                          "ground_truth":  59,
+                          "precision":  0.6104999990591365,
+                          "recall":  0.2711864406779661,
+                          "map50":  0.34190051422026946,
+                          "map50_95":  0.20808845957940117
+                      },
+                      {
+                          "class_id":  5,
+                          "class_name":  "Phone",
+                          "ground_truth":  238,
+                          "precision":  0.9491765610833124,
+                          "recall":  0.6277698394079038,
+                          "map50":  0.745887333581086,
+                          "map50_95":  0.5823876555387342
+                      }
+                  ],
+    "note":  "The five-class mean excludes entire images containing Irregular GT; the detector and exported labels remain six-class."
+}

@@ -1,0 +1,4 @@
+# Install in a separate environment to avoid changing imgseg's NumPy 2 stack.
+mediapipe==0.10.21
+numpy>=1.26,<2
+opencv-contrib-python>=4.10,<4.12

@@ -1,0 +1,93 @@
+{
+    "created_at_utc":  "2026-11-23T14:05:31.017636+00:00",
+    "model":  "roi_detection/artifacts/weights/current_fused_rgb.pt",
+    "model_sha256":  "af3fe12c06f0aef06aa7371d788450e0a0b3bc9d5955aa9945bb17665d3e179f",
+    "dataset":  "roi_dataset/datasets/",
+    "test_images":  400,
+    "imgsz":  640,
+    "batch":  4,
+    "device":  "0",
+    "map50":  0.6633435204564363,
+    "map50_95":  0.45996855361591504,
+    "mean_precision":  0.753330084449669,
+    "mean_recall":  0.6351550993039082,
+    "class_metrics":  [
+                          {
+                              "class_id":  0,
+                              "class_name":  "Cylinder",
+                              "precision":  0.8523092352041682,
+                              "recall":  0.8288044499034727,
+                              "map50":  0.8781536017353992,
+                              "map50_95":  0.6587670047998355
+                          },
+                          {
+                              "class_id":  1,
+                              "class_name":  "Cuboid",
+                              "precision":  0.6397654230916181,
+                              "recall":  0.43333333333333335,
+                              "map50":  0.46480711683410747,
+                              "map50_95":  0.2659366874120961
+                          },
+                          {
+                              "class_id":  2,
+                              "class_name":  "Pouch",
+                              "precision":  0.8556236686198833,
+                              "recall":  0.596900103899462,
+                              "map50":  0.7314138092182669,
+                              "map50_95":  0.4673848545741717
+                          },
+                          {
+                              "class_id":  3,
+                              "class_name":  "Flat_Pack",
+                              "precision":  0.3541501023966349,
+                              "recall":  0.3067314183645998,
+                              "map50":  0.20019404010372488,
+                              "map50_95":  0.1124486009256219
+                          },
+                          {
+                              "class_id":  4,
+                              "class_name":  "Irregular",
+                              "precision":  0.858230692118186,
+                              "recall":  0.8571428571428571,
+                              "map50":  0.8496153846153846,
+                              "map50_95":  0.6069070512820512
+                          },
+                          {
+                              "class_id":  5,
+                              "class_name":  "Phone",
+                              "precision":  0.9599013852675223,
+                              "recall":  0.7880184331797235,
+                              "map50":  0.8558771702317343,
+                              "map50_95":  0.6483671227017141
+                          }
+                      ],
+    "operating_conf":  0.15,
+    "coarse_iou_threshold":  0.5,
+    "coarse_metrics":  {
+                           "Product":  {
+                                           "tp":  361,
+                                           "fp":  91,
+                                           "fn":  99,
+                                           "gt":  460,
+                                           "pred":  452,
+                                           "same_shape_tp":  297,
+                                           "precision":  0.7986725663716814,
+                                           "recall":  0.7847826086956522,
+                                           "f1":  0.7916666666666666,
+                                           "shape_accuracy_among_matched":  0.8227146814404432
+                                       },
+                           "Phone":  {
+                                         "tp":  178,
+                                         "fp":  14,
+                                         "fn":  39,
+                                         "gt":  217,
+                                         "pred":  192,
+                                         "same_shape_tp":  178,
+                                         "precision":  0.9270833333333334,
+                                         "recall":  0.8202764976958525,
+                                         "f1":  0.8704156479217604,
+                                         "shape_accuracy_among_matched":  1.0
+                                     }
+                       },
+    "note":  "Six-class AP uses Ultralytics test validation. Coarse Product/Phone metrics use predict at the operating confidence, greedy one-to-one IoU\u003e=0.5 matching; five product shapes are merged."
+}

@@ -1,0 +1,5 @@
+# Existing imgseg environment is compatible. Do not reinstall torch unnecessarily.
+ultralytics==8.3.200
+opencv-python>=4.10,<5
+numpy>=1.26,<3
+PyYAML>=6,<7
